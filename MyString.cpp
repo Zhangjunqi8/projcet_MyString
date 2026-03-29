@@ -108,4 +108,5 @@ int main()
 
     MyString s2(s1);
     std::cout<<s2<<std::endl;
+    return 0;
 }
